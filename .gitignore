@@ -43,6 +43,11 @@ flutter_*.png
 linked_*.ds
 unlinked.ds
 unlinked_spec.ds
+.pub-cache/
+coverage/
+.idea/
+*.iml
+android/local.properties
 
 # FVM Version Cache
 .fvm/
